@@ -1,7 +1,7 @@
 ---
 date: '4'
 title: 'Money Management App'
-cover: './money.png'
+cover: './demo.png'
 github: 'https://github.com/Yahiyamuhammed/money-app'
 external: ''
 tech:
