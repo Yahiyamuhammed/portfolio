@@ -1,11 +1,13 @@
 ---
-date: '2017-04-01'
-title: 'Developer'
-company: 'Scout Studio'
-location: 'Northeastern University'
-range: 'Spring 2016 & 2017'
-url: 'https://web.northeastern.edu/scout/'
+date: '2023-01-01'
+title: 'Full Stack E-commerce System'
+company: 'Gadjetify'
+location: 'Remote'
+range: 'Built Recently'
+url: 'https://github.com/Yahiyamuhammed/Gadjetify'
 ---
 
-- Collaborated with other student designers and engineers on pro-bono projects to create new brands, design systems, and websites for organizations in the community
-- Built and delivered technical solutions according to stakeholder business requirements
+- Built a full-stack e-commerce application with product and cart features
+- Handled backend APIs, database integration, and frontend logic
+- Implemented user interactions and data flow between client and server
+- Learned end-to-end application architecture

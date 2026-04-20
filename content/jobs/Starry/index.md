@@ -1,12 +1,12 @@
 ---
-date: '2016-12-21'
-title: 'Software Engineer Co-op'
-company: 'Starry'
-location: 'Boston, MA'
-range: 'July - December 2016'
-url: 'https://starry.com/'
+date: '2025-01-01'
+title: 'Mobile Expense Tracker'
+company: 'Money Management App'
+location: 'Remote'
+range: 'Built Recently'
+url: 'https://github.com/Yahiyamuhammed/money-app'
 ---
 
-- Engineered and improved major features of Starry's customer-facing Android web app using ES6, Handlebars, Backbone, Marionette, and CSS
-- Proposed and implemented scalable solutions to issues identified with cloud services and applications responsible for communicating with the Starry Station internet router
-- Collaborated with designers and other developers to ensure thoughtful and consistent user experiences across Starry’s iOS and Android mobile apps
+- Developed a mobile app to track and manage expenses
+- Focused on structured data handling and usability
+- Built using React Native for cross-platform support

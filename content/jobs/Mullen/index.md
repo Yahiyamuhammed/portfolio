@@ -1,12 +1,13 @@
 ---
-date: '2015-12-21'
-title: 'Creative Technologist Co-op'
-company: 'MullenLowe'
-location: 'Boston, MA'
-range: 'July - December 2015'
-url: 'https://us.mullenlowe.com/'
+date: '2024-01-01'
+title: 'Real-Time Messaging Application'
+company: 'Chat App'
+location: 'Remote'
+range: 'Built Recently'
+url: 'https://github.com/Yahiyamuhammed/chat'
 ---
 
-- Developed, maintained, and shipped production code for client websites primarily using HTML, CSS, Sass, JavaScript, and jQuery
-- Performed quality assurance tests on various sites to ensure cross-browser compatibility and mobile responsiveness
-- Clients included JetBlue, Lovesac, U.S. Cellular, U.S. Department of Defense, and more
+- Developed a real-time chat system for user-to-user communication
+- Implemented instant messaging using WebSockets (Socket.io)
+- Managed user data and message storage with MongoDB
+- Focused on real-time performance and smooth interaction
