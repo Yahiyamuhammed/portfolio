@@ -125,8 +125,15 @@ const About = () => {
     sr.reveal(revealContainer.current, srConfig());
   }, []);
 
-  const skills = ['JavaScript (ES6+)', 'TypeScript', 'React', 'Eleventy', 'Node.js', 'WordPress'];
-
+  const skills = [
+    'JavaScript (ES6+)',
+    'Node.js',
+    'Express.js',
+    'MongoDB',
+    'React',
+    'HTML & CSS',
+    'Git & GitHub',
+  ];
   return (
     <StyledAboutSection id="about" ref={revealContainer}>
       <h2 className="numbered-heading">About Me</h2>
@@ -134,28 +141,26 @@ const About = () => {
       <div className="inner">
         <StyledText>
           <div>
-  <p>
-    Hello! My name is Yahiya, and I enjoy building applications that live on the internet.
-    My journey into development started by experimenting with small projects and gradually
-    grew into building complete full-stack applications.
-  </p>
+            <p>
+              Hello! My name is Yahiya, and I enjoy building applications that live on the internet.
+              My journey into development started by experimenting with small projects and gradually
+              grew into building complete full-stack applications.
+            </p>
 
-  <p>
-    Over time, I’ve worked on a variety of projects ranging from real-time chat systems to
-    automation tools and full-stack web applications. I enjoy working on both the backend
-    and frontend, turning ideas into working products with clean and efficient logic.
-  </p>
+            <p>
+              Over time, I’ve worked on a variety of projects ranging from real-time chat systems to
+              automation tools and full-stack web applications. I enjoy working on both the backend
+              and frontend, turning ideas into working products with clean and efficient logic.
+            </p>
 
-  <p>
-    Currently, I’m focused on improving my backend development skills using Node.js while
-    continuing to build full-stack applications with the MERN stack. I’m especially interested
-    in building systems that solve real problems and can scale.
-  </p>
+            <p>
+              Currently, I’m focused on improving my backend development skills using Node.js while
+              continuing to build full-stack applications with the MERN stack. I’m especially
+              interested in building systems that solve real problems and can scale.
+            </p>
 
-  <p>
-    Here are a few technologies I’ve been working with recently:
-  </p>
-</div>
+            <p>Here are a few technologies I’ve been working with recently:</p>
+          </div>
 
           <ul className="skills-list">
             {skills && skills.map((skill, i) => <li key={i}>{skill}</li>)}
