@@ -1,15 +1,17 @@
 ---
 date: '1'
-title: 'Halcyon Theme'
-cover: './halcyon.png'
-github: 'https://github.com/bchiang7/halcyon-site'
-external: 'https://halcyon-theme.netlify.com/'
+title: 'Auto Reel App'
+cover: './demo.png'
+github: 'https://github.com/Yahiyamuhammed/reel-finder'
+external: ''
+cta: ''
 tech:
-  - VS Code
-  - Sublime Text
-  - Atom
-  - iTerm2
-  - Hyper
+  - Node.js
+  - APIs
+  - Automation
+  - Gemini AI
 ---
 
-A minimal, dark blue theme for VS Code, Sublime Text, Atom, iTerm, and more. Available on [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=brittanychiang.halcyon-vscode), [Package Control](https://packagecontrol.io/packages/Halcyon%20Theme), [Atom Package Manager](https://atom.io/themes/halcyon-syntax), and [npm](https://www.npmjs.com/package/hyper-halcyon-theme).
+An automation-based application that generates and publishes reels automatically.
+
+Built to explore content automation, API integrations, and AI-assisted workflows. The system focuses on reducing manual effort in content creation and streamlining the publishing process.
