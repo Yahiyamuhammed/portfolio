@@ -65,21 +65,22 @@ const Hero = () => {
   const four = (
     <>
       <p>
-        I focus on building real-world products using Node.js, React, and MongoDB. I enjoy turning ideas into working systems, from backend logic to clean user interfaces.
+        I focus on building real-world products using Node.js, React, and MongoDB. I enjoy turning
+        ideas into working systems, from backend logic to clean user interfaces.
       </p>
     </>
   );
-  const five = (
-    <a
-      className="email-link"
-      href="https://www.newline.co/courses/build-a-spotify-connected-app"
-      target="_blank"
-      rel="noreferrer">
-      Check out my course!
-    </a>
-  );
+  // const five = (
+  //   <a
+  //     className="email-link"
+  //     href="https://www.newline.co/courses/build-a-spotify-connected-app"
+  //     target="_blank"
+  //     rel="noreferrer">
+  //     Check out my course!
+  //   </a>
+  // );
 
-  const items = [one, two, three, four, five];
+  const items = [one, two, three, four];
 
   return (
     <StyledHeroSection>
