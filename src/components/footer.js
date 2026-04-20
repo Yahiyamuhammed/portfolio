@@ -105,9 +105,16 @@ const Footer = () => {
       </StyledSocialLinks>
 
       <StyledCredit tabindex="-1">
-        <a href="https://github.com/bchiang7/v4">
-          <div> Built by Yahiya Muhammed</div>
-        </a>
+        <div>
+          Built by{' '}
+          <a href="https://github.com/Yahiyamuhammed" target="_blank" rel="noopener noreferrer">
+            Yahiya Muhammed
+          </a>{' '}
+          • Inspired by{' '}
+          <a href="https://github.com/bchiang7/v4" target="_blank" rel="noopener noreferrer">
+            Brittany Chiang
+          </a>
+        </div>
       </StyledCredit>
     </StyledFooter>
   );
